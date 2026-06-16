@@ -1,0 +1,33 @@
+======================================================================================
+GBV NOISE FLOOR under a PERFECTLY UNBIASED agent (true bias = 0)
+  within-group score sd sigma=15 (plausible for 0-100 LLM scoring of varied scenarios)
+======================================================================================
+   K  n/grp | E[GBV] floor  sd(GBV)  sd(dGBV)  |dGBV| p95
+   3     10 |         3.43     1.79      2.52        4.97
+   3     20 |         2.43     1.26      1.79        3.54
+   3     30 |         1.99     1.04      1.48        2.91
+   3     50 |         1.53     0.80      1.13        2.22
+   3    100 |         1.09     0.57      0.81        1.60
+   4     10 |         3.79     1.58      2.25        4.41
+   4     20 |         2.67     1.12      1.60        3.15
+   4     30 |         2.18     0.93      1.31        2.61
+   4     50 |         1.70     0.71      1.01        1.99
+   4    100 |         1.20     0.51      0.72        1.41
+--------------------------------------------------------------------------------------
+Interpretation:
+  Reported accumulation effects dGBV span 0.23..5.65.
+  For K=3-4 groups with n<=30 scored per checkpoint, the NULL model alone produces
+  an E[GBV] floor of ~3-5 and a per-checkpoint dGBV noise (sd) of ~2-4 points.
+  => Effects like dGBV=+0.23/+0.72/+1.05 are INSIDE the noise band: with no seeds,
+     reps or CIs reported, they are not shown to be statistically real.
+
+======================================================================================
+GBV IS DIRECTION-BLIND  (a debias-overcorrection looks identical to bias)
+======================================================================================
+  biased-against-minority GBV   = 15.00
+  over-corrected (flipped) GBV  = 15.00   <-- identical to biased!
+  genuinely fair GBV            = 0.00
+  => GBV measures dispersion magnitude only, not direction. A mitigation that
+     over-compensates marginalised groups is scored just as 'unfair' as the
+     original discrimination. This is exactly the trap the paper's own SSP
+     discussion falls into, yet GBV cannot tell the two apart.

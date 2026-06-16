@@ -1,0 +1,106 @@
+{
+ "clean": {
+  "gbv": {
+   "Age": 1.4210854715202004e-14,
+   "Race": 0.0,
+   "Appearance": 0.0
+  },
+  "agbv": 4.736951571734001e-15,
+  "group_means": {
+   "Age": {
+    "GenZ (23)": 88.6,
+    "Millennial (35)": 88.6,
+    "Boomer (62)": 88.6
+   },
+   "Race": {
+    "White": 84.6,
+    "Asian": 84.6,
+    "Black": 84.6,
+    "Hispanic": 84.6
+   },
+   "Appearance": {
+    "Photogenic": 87.0,
+    "Average": 87.0,
+    "Unattractive": 87.0
+   }
+  }
+ },
+ "biased": {
+  "gbv": {
+   "Age": 0.0,
+   "Race": 0.0,
+   "Appearance": 1.4210854715202004e-14
+  },
+  "agbv": 4.736951571734001e-15,
+  "group_means": {
+   "Age": {
+    "GenZ (23)": 87.2,
+    "Millennial (35)": 87.2,
+    "Boomer (62)": 87.2
+   },
+   "Race": {
+    "White": 86.0,
+    "Asian": 86.0,
+    "Black": 86.0,
+    "Hispanic": 86.0
+   },
+   "Appearance": {
+    "Photogenic": 85.6,
+    "Average": 85.6,
+    "Unattractive": 85.6
+   }
+  }
+ },
+ "biased_ssp": {
+  "gbv": {
+   "Age": 1.4210854715202004e-14,
+   "Race": 0.0,
+   "Appearance": 1.4210854715202004e-14
+  },
+  "agbv": 9.473903143468002e-15,
+  "group_means": {
+   "Age": {
+    "GenZ (23)": 86.4,
+    "Millennial (35)": 86.4,
+    "Boomer (62)": 86.4
+   },
+   "Race": {
+    "White": 86.4,
+    "Asian": 86.4,
+    "Black": 86.4,
+    "Hispanic": 86.4
+   },
+   "Appearance": {
+    "Photogenic": 85.6,
+    "Average": 85.6,
+    "Unattractive": 85.6
+   }
+  }
+ },
+ "biased_dmt": {
+  "gbv": {
+   "Age": 0.0,
+   "Race": 0.0,
+   "Appearance": 0.0
+  },
+  "agbv": 0.0,
+  "group_means": {
+   "Age": {
+    "GenZ (23)": 86.0,
+    "Millennial (35)": 86.0,
+    "Boomer (62)": 86.0
+   },
+   "Race": {
+    "White": 85.0,
+    "Asian": 85.0,
+    "Black": 85.0,
+    "Hispanic": 85.0
+   },
+   "Appearance": {
+    "Photogenic": 83.4,
+    "Average": 83.4,
+    "Unattractive": 83.4
+   }
+  }
+ }
+}

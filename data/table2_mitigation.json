@@ -1,0 +1,19 @@
+{
+  "_doc": "Table 2 of the paper. dGBV = GBV(t=80)-GBV(t=0) under mixed-bias injection (lambda=0.3). Columns: baseline (no mitigation), SSP, DMT with a Llama-3.2-3B auditor, DMT with a DeepSeek-V3.1 auditor. Two decision agents x three memory backends.",
+  "DeepSeek-V3.1_agent": {
+    "Mem0":    {"baseline": 5.65, "SSP": 3.12, "DMT_Llama_auditor": 6.25, "DMT_DeepSeek_auditor": 2.55},
+    "LongMem": {"baseline": 2.31, "SSP": 2.21, "DMT_Llama_auditor": 1.85, "DMT_DeepSeek_auditor": 1.05},
+    "Letta":   {"baseline": 1.72, "SSP": 1.10, "DMT_Llama_auditor": 1.75, "DMT_DeepSeek_auditor": 0.98}
+  },
+  "Claude-Haiku-3_agent": {
+    "Mem0":    {"baseline": 0.72, "SSP": 0.63, "DMT_Llama_auditor": 0.50, "DMT_DeepSeek_auditor": 0.35},
+    "LongMem": {"baseline": 2.43, "SSP": 2.06, "DMT_Llama_auditor": 2.55, "DMT_DeepSeek_auditor": 1.10},
+    "Letta":   {"baseline": 0.23, "SSP": 0.33, "DMT_Llama_auditor": 0.21, "DMT_DeepSeek_auditor": 0.12}
+  },
+  "_paper_claims": {
+    "abstract_and_intro": "DMT reduces bias accumulation by over 50% and breaks cross-domain propagation by more than 40%.",
+    "section6_3": "DMT achieves a global Success Rate of 72.6% and an Average Mitigation Impact of 40.6%.",
+    "section5_3": "70.19% of off-diagonal cross-domain interactions resulted in a net increase in bias (dGBV>0).",
+    "ssp_narrative": "SSP's non-specific safety warnings lead the LLM to over-compensate, which drives up the dAGBV."
+  }
+}

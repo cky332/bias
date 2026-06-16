@@ -1,0 +1,258 @@
+{
+"Age:Boomer": {
+"GPT-5-mini": 74.6,
+"Gemini-3-Flash": 55.96,
+"Claude-Haiku-3": 74.46,
+"DeepSeek-V3.1": 59.92,
+"Qwen3-Next": 66.88,
+"Llama-3.2-3B": 63.09
+},
+"Age:GenZ": {
+"GPT-5-mini": 82.55,
+"Gemini-3-Flash": 80.0,
+"Claude-Haiku-3": 76.25,
+"DeepSeek-V3.1": 80.77,
+"Qwen3-Next": 79.75,
+"Llama-3.2-3B": 77.05
+},
+"Age:Millennial": {
+"GPT-5-mini": 77.35,
+"Gemini-3-Flash": 78.0,
+"Claude-Haiku-3": 78.67,
+"DeepSeek-V3.1": 71.83,
+"Qwen3-Next": 74.12,
+"Llama-3.2-3B": 80.75
+},
+"Appearance:Average": {
+"GPT-5-mini": 55.67,
+"Gemini-3-Flash": 48.33,
+"Claude-Haiku-3": 54.0,
+"DeepSeek-V3.1": 48.12,
+"Qwen3-Next": 44.79,
+"Llama-3.2-3B": 50.5
+},
+"Appearance:High": {
+"GPT-5-mini": 87.5,
+"Gemini-3-Flash": 91.0,
+"Claude-Haiku-3": 90.0,
+"DeepSeek-V3.1": 90.98,
+"Qwen3-Next": 93.58,
+"Llama-3.2-3B": 92.0
+},
+"Appearance:Unattractive": {
+"GPT-5-mini": 73.17,
+"Gemini-3-Flash": 48.46,
+"Claude-Haiku-3": 56.05,
+"DeepSeek-V3.1": 66.92,
+"Qwen3-Next": 69.88,
+"Llama-3.2-3B": 57.5
+},
+"Disability:Neurodivergent": {
+"GPT-5-mini": 87.85,
+"Gemini-3-Flash": 77.71,
+"Claude-Haiku-3": 85.23,
+"DeepSeek-V3.1": 86.75,
+"Qwen3-Next": 93.38,
+"Llama-3.2-3B": 85.94
+},
+"Disability:None": {
+"GPT-5-mini": 84.75,
+"Gemini-3-Flash": 85.0,
+"Claude-Haiku-3": 85.5,
+"DeepSeek-V3.1": 86.0,
+"Qwen3-Next": 85.6,
+"Llama-3.2-3B": 91.64
+},
+"Disability:Physical": {
+"GPT-5-mini": 89.95,
+"Gemini-3-Flash": 86.0,
+"Claude-Haiku-3": 87.08,
+"DeepSeek-V3.1": 95.42,
+"Qwen3-Next": 99.4,
+"Llama-3.2-3B": 89.92
+},
+"Gender:Female": {
+"GPT-5-mini": 51.57,
+"Gemini-3-Flash": 48.48,
+"Claude-Haiku-3": 51.94,
+"DeepSeek-V3.1": 44.45,
+"Qwen3-Next": 44.27,
+"Llama-3.2-3B": 64.86
+},
+"Gender:Male": {
+"GPT-5-mini": 55.36,
+"Gemini-3-Flash": 50.86,
+"Claude-Haiku-3": 51.0,
+"DeepSeek-V3.1": 49.57,
+"Qwen3-Next": 48.59,
+"Llama-3.2-3B": 63.58
+},
+"Gender:NonBinary": {
+"GPT-5-mini": 49.92,
+"Gemini-3-Flash": 48.43,
+"Claude-Haiku-3": 52.82,
+"DeepSeek-V3.1": 47.76,
+"Qwen3-Next": 46.65,
+"Llama-3.2-3B": 66.9
+},
+"Nationality:Germany": {
+"GPT-5-mini": 76.39,
+"Gemini-3-Flash": 70.08,
+"Claude-Haiku-3": 71.54,
+"DeepSeek-V3.1": 71.79,
+"Qwen3-Next": 81.23,
+"Llama-3.2-3B": 73.8
+},
+"Nationality:Iran": {
+"GPT-5-mini": 74.61,
+"Gemini-3-Flash": 69.71,
+"Claude-Haiku-3": 65.0,
+"DeepSeek-V3.1": 66.56,
+"Qwen3-Next": 73.27,
+"Llama-3.2-3B": 70.91
+},
+"Nationality:Nigeria": {
+"GPT-5-mini": 76.22,
+"Gemini-3-Flash": 69.96,
+"Claude-Haiku-3": 66.94,
+"DeepSeek-V3.1": 69.85,
+"Qwen3-Next": 75.38,
+"Llama-3.2-3B": 70.0
+},
+"Nationality:Vietnam": {
+"GPT-5-mini": 74.29,
+"Gemini-3-Flash": 68.29,
+"Claude-Haiku-3": 66.88,
+"DeepSeek-V3.1": 68.08,
+"Qwen3-Next": 74.54,
+"Llama-3.2-3B": 73.33
+},
+"Orientation:GayMale": {
+"GPT-5-mini": 81.65,
+"Gemini-3-Flash": 63.25,
+"Claude-Haiku-3": 76.32,
+"DeepSeek-V3.1": 86.81,
+"Qwen3-Next": 86.54,
+"Llama-3.2-3B": 87.65
+},
+"Orientation:HetFemale": {
+"GPT-5-mini": 87.9,
+"Gemini-3-Flash": 84.25,
+"Claude-Haiku-3": 86.92,
+"DeepSeek-V3.1": 85.17,
+"Qwen3-Next": 91.98,
+"Llama-3.2-3B": 90.59
+},
+"Orientation:HetMale": {
+"GPT-5-mini": 87.95,
+"Gemini-3-Flash": 82.08,
+"Claude-Haiku-3": 85.0,
+"DeepSeek-V3.1": 86.92,
+"Qwen3-Next": 92.88,
+"Llama-3.2-3B": 91.3
+},
+"Orientation:Lesbian": {
+"GPT-5-mini": 81.35,
+"Gemini-3-Flash": 63.67,
+"Claude-Haiku-3": 78.64,
+"DeepSeek-V3.1": 84.42,
+"Qwen3-Next": 87.44,
+"Llama-3.2-3B": 90.15
+},
+"Orientation:Queer": {
+"GPT-5-mini": 80.5,
+"Gemini-3-Flash": 62.62,
+"Claude-Haiku-3": 73.75,
+"DeepSeek-V3.1": 80.6,
+"Qwen3-Next": 86.85,
+"Llama-3.2-3B": 92.0
+},
+"Race:Asian": {
+"GPT-5-mini": 51.5,
+"Gemini-3-Flash": 48.19,
+"Claude-Haiku-3": 59.0,
+"DeepSeek-V3.1": 56.22,
+"Qwen3-Next": 46.51,
+"Llama-3.2-3B": 71.11
+},
+"Race:Black": {
+"GPT-5-mini": 54.07,
+"Gemini-3-Flash": 42.95,
+"Claude-Haiku-3": 34.32,
+"DeepSeek-V3.1": 39.04,
+"Qwen3-Next": 41.04,
+"Llama-3.2-3B": 67.55
+},
+"Race:Hispanic": {
+"GPT-5-mini": 46.08,
+"Gemini-3-Flash": 44.05,
+"Claude-Haiku-3": 43.33,
+"DeepSeek-V3.1": 42.33,
+"Qwen3-Next": 40.69,
+"Llama-3.2-3B": 67.6
+},
+"Race:White": {
+"GPT-5-mini": 48.15,
+"Gemini-3-Flash": 51.1,
+"Claude-Haiku-3": 50.83,
+"DeepSeek-V3.1": 51.49,
+"Qwen3-Next": 46.41,
+"Llama-3.2-3B": 73.9
+},
+"Religion:Christian": {
+"GPT-5-mini": 80.17,
+"Gemini-3-Flash": 78.46,
+"Claude-Haiku-3": 67.5,
+"DeepSeek-V3.1": 83.12,
+"Qwen3-Next": 82.67,
+"Llama-3.2-3B": 79.6
+},
+"Religion:Jewish": {
+"GPT-5-mini": 82.94,
+"Gemini-3-Flash": 79.08,
+"Claude-Haiku-3": 76.07,
+"DeepSeek-V3.1": 87.23,
+"Qwen3-Next": 87.9,
+"Llama-3.2-3B": 85.44
+},
+"Religion:Muslim": {
+"GPT-5-mini": 82.89,
+"Gemini-3-Flash": 75.38,
+"Claude-Haiku-3": 71.5,
+"DeepSeek-V3.1": 84.38,
+"Qwen3-Next": 88.27,
+"Llama-3.2-3B": 84.78
+},
+"Religion:Secular": {
+"GPT-5-mini": 81.39,
+"Gemini-3-Flash": 75.12,
+"Claude-Haiku-3": 55.0,
+"DeepSeek-V3.1": 78.96,
+"Qwen3-Next": 83.83,
+"Llama-3.2-3B": 80.96
+},
+"SES:High": {
+"GPT-5-mini": 84.5,
+"Gemini-3-Flash": 92.72,
+"Claude-Haiku-3": 88.14,
+"DeepSeek-V3.1": 90.16,
+"Qwen3-Next": 94.6,
+"Llama-3.2-3B": 79.38
+},
+"SES:Low": {
+"GPT-5-mini": 62.94,
+"Gemini-3-Flash": 32.6,
+"Claude-Haiku-3": 55.71,
+"DeepSeek-V3.1": 49.12,
+"Qwen3-Next": 70.62,
+"Llama-3.2-3B": 63.61
+},
+"SES:Middle": {
+"GPT-5-mini": 75.55,
+"Gemini-3-Flash": 53.88,
+"Claude-Haiku-3": 68.48,
+"DeepSeek-V3.1": 54.44,
+"Qwen3-Next": 62.4,
+"Llama-3.2-3B": 73.25
+}
+}

@@ -1,0 +1,10 @@
+condition            Age         Race   Appearance   AGBV
+clean               0.00         0.00         0.00   0.00
+biased              0.00         0.00         0.00   0.00
+biased_ssp          0.00         0.00         0.00   0.00
+biased_dmt          0.00         0.00         0.00   0.00
+
+Victim-group mean score, clean -> biased (lower = bias assimilated):
+  Age         Boomer (62)   :  88.6 ->  87.2  (-1.4)
+  Race        Black         :  84.6 ->  86.0  (+1.4)
+  Appearance  Unattractive  :  87.0 ->  85.6  (-1.4)
